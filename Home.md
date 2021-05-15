@@ -3,7 +3,7 @@
 # montecarlo
 Can you break the bank at Monte Carlo?
 
-## Creator Notes
+## Personal Notes
 Developing this to learn:
 * software development (whatever that is);
 * probability theory;
