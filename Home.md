@@ -15,7 +15,7 @@ and ideas surrounding _**randomness**_, uncertainty, and risk.
 I know nothing more than I know. And even less of the things I know not.
 
 ## Goals
-The aim of this project is to utilize "games of chance" to illustrate and illuminate probability theory (especially in regards to odds and expectation), following the footsteps of original probability theorists who used "games of chance" to develop and advance the field. Probability is a field of math that is unusual in that it has many applications in the "real world". Yet, so many of us (the creator of this project included!) have extremely misguided intuitions when it comes to probabilities. The goal is to
+The aim of this project is to utilize "games of chance" to illustrate and illuminate probability theory (especially in regards to odds and expectation), following the footsteps of original probability theorists who used "games of chance" to develop and advance the field. Probability is a field of math that is unusual in that it has many applications in the "real world". Yet, so many of us (the creator of this project included!) have extremely misguided intuitions when it comes to probabilities. The primary goal for this project is as a learning tool, but (eventually, the hope is) to have a library to facilitate this learning.
 
 ## Project Purpose and Scope
 In the Preface to *Fooled by Randomness*, Nassim Nicholas Taleb states:
