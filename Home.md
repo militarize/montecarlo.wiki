@@ -25,7 +25,7 @@ The [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem) might
 
 There are other questions, of course, that we could just as easily ask:
 * Given a coin, how many flips before we can determine its fairness?
-* Related: do "monkeys throwing darts" have the same stock market precision as hedge fund managers?
+* Do "monkeys throwing darts" have the same stock market precision as hedge fund managers?
 * What do those "tiny" fees and commissions really add up to?
 * Is it ever "logical" to buy a lottery ticket (and other numbers games)?
 
