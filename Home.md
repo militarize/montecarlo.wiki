@@ -21,7 +21,7 @@ The aim of this project is to utilize "games of chance" to illustrate and illumi
 
 The [birthday problem](https://en.wikipedia.org/wiki/Birthday_problem) is a famous example of a probabilistic result that is unintuitive. The problem can be phrased a number of ways but, in short, involves the probability that among *n* people, two of them will have the same birthday. It surprises many to know that with only 23 people, the probability of two of them sharing a birthday exceeds 50%.
 
-The [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem) might be the most infamous example of a probability experiment whose conclusions are not only unintuitive, but (at least to many people) are "wrong". Even Paul Erdős refused to believe it. Apparently, as is fitting for this project, he apparently became convinced only after being shown a computer simulation.
+The [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem) might be the most infamous example of a probability experiment whose conclusions are not only unintuitive, but (at least to many people) are "wrong". Even Paul Erdős refused to believe it. Apparently, as is fitting for this project, he became convinced only after being shown a computer simulation.
 
 There are other questions, of course, that we could just as easily ask:
 * Given a coin, how many flips before we can determine its fairness?
