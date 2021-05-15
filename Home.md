@@ -17,6 +17,18 @@ I know nothing more than I know. And even less of the things I know not.
 ## Goals
 The aim of this project is to utilize "games of chance" to illustrate and illuminate probability theory (especially in regards to odds and expectation), following the footsteps of original probability theorists who used "games of chance" to develop and advance the field. Probability is a field of math that is unusual in that it has many applications in the "real world". Yet, so many of us (the creator of this project included!) have extremely misguided intuitions when it comes to probabilities. The primary goal for this project is as a learning tool, but (eventually, the hope is) to have a library to facilitate this learning.
 
+**Examples**
+
+The [birthday problem](https://en.wikipedia.org/wiki/Birthday_problem) is a famous example of a probabilistic result that is unintuitive. The problem can be phrased a number of ways but, in short, involves the probability that among *n* people, two of them will have the same birthday. It surprises many to know that with only 23 people, the probability of two of them sharing a birthday exceeds 50%.
+
+The [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem) might be the most infamous example of a probability experiment whose conclusions are not only unintuitive, but (at least to many people) are "wrong". Even Paul Erdős refused to believe it. Apparently, as is fitting for this project, he apparently became convinced only after being shown a computer simulation.
+
+There are other questions, of course, that we could just as easily ask:
+* Given a coin, how many flips before we can determine its fairness?
+* Related: do "monkeys throwing darts" have the same stock market precision as hedge fund managers?
+* What do those "tiny" fees and commissions really add up to?
+* Is it ever "logical" to buy a lottery ticket (and other numbers games)?
+
 ## Project Purpose and Scope
 In the Preface to *Fooled by Randomness*, Nassim Nicholas Taleb states:
 
